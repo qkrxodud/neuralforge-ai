@@ -1,0 +1,17 @@
+### POST request to chat oneshot
+POST http://127.0.0.1:8080/chat/oneshot
+Content-Type: application/json
+
+{
+  "requests": "안녕하세요",
+  "llmModel": "gpt-4o"
+}
+###
+
+POST http://127.0.0.1:8080/chat/oneshot
+Content-Type: application/json
+
+{
+  "requests": "안녕하세요",
+  "llmModel": "gemini-2-0-flash"
+}
